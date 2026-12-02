@@ -3,7 +3,7 @@
 
 
   <a href="https://rentry.co/atomic"><img src="https://img.shields.io/badge/ame-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> / marshall ⚣⠀ 
-![](https://komarev.com/ghpvc/?username=drunkenlament&color=000000&style=plastic&label=views+♰+ ) <br> handsome angel prince , <a href="https://github.com/drunkenlament"><img src="https://img.shields.io/badge/taken-♡︎-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> 
+![](https://komarev.com/ghpvc/?username=aIfredfjones&color=000000&style=plastic&label=views+♰+ ) <br> handsome angel prince , <a href="https://github.com/drunkenlament"><img src="https://img.shields.io/badge/taken-♡︎-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a> 
 
 
 
